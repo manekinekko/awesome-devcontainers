@@ -59,6 +59,7 @@
 - [Mode VC Founder Capital & Equity Workbench](https://modevc.com/tools/) - 18 free browser-side startup calculators for founders: SAFE & option pool dilution, 409A strike price, ISO vs. NSO AMT tax, Venture Debt vs. Equity, ESOP grants, and LLM/GPU unit economics.
 - [dtshim](https://github.com/korableg/dtshim) - Run host commands from inside a dev container: a symlinked client forwards args, env, and stdin to a host daemon over TCP or a Unix socket, so host-only CLIs and their credentials stay on the host, with an optional allowlist policy.
 - [devcontainerguard](https://github.com/hamarshehmhmd/devcontainerguard) - Fast single-binary security linter for `devcontainer.json` and Dev Container Features: privileged mode, Docker socket and home mounts, unpinned images, secrets, and risks for AI coding agents running inside the container. SARIF output and a GitHub Action.
+- [RepoDoctor](https://github.com/Feynman-13/repo-doctor) - Open source (MIT) CLI and GitHub Action that gives any repository a 36-check health score with HTML/Markdown/JSON/SARIF reports and configurable CI gates.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
