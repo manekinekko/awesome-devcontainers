@@ -60,6 +60,7 @@
 - [dtshim](https://github.com/korableg/dtshim) - Run host commands from inside a dev container: a symlinked client forwards args, env, and stdin to a host daemon over TCP or a Unix socket, so host-only CLIs and their credentials stay on the host, with an optional allowlist policy.
 - [devcontainerguard](https://github.com/hamarshehmhmd/devcontainerguard) - Fast single-binary security linter for `devcontainer.json` and Dev Container Features: privileged mode, Docker socket and home mounts, unpinned images, secrets, and risks for AI coding agents running inside the container. SARIF output and a GitHub Action.
 - [Cactus](https://github.com/f-lucini/Cactus) - Runs AI coding agents (Claude Code, Codex) in a dev container opened in VS Code, Cursor or Kiro, with short-lived AWS credentials scoped down from the user's: read-only by default, widened through just-in-time, least-privilege requests the user approves. Optional AWS deny guards, an egress allowlist, per-repository git tokens, and a host-side journal of every prompt and tool call.
+- [MOTSELL Compose Check](https://github.com/motsell/compose-check) | [Dev Container Feature](https://github.com/motsell/compose-check/releases/tag/devcontainer-v0.2.1) - MIT-licensed offline CLI and Dev Container Feature that compares two normalized Docker Compose configurations for volume-prefix drift, network name changes, and missing explicit mounts before migration.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
