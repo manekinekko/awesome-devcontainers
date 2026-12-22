@@ -60,6 +60,7 @@
 - [dtshim](https://github.com/korableg/dtshim) - Run host commands from inside a dev container: a symlinked client forwards args, env, and stdin to a host daemon over TCP or a Unix socket, so host-only CLIs and their credentials stay on the host, with an optional allowlist policy.
 - [devcontainerguard](https://github.com/hamarshehmhmd/devcontainerguard) - Fast single-binary security linter for `devcontainer.json` and Dev Container Features: privileged mode, Docker socket and home mounts, unpinned images, secrets, and risks for AI coding agents running inside the container. SARIF output and a GitHub Action.
 - [Cactus](https://github.com/f-lucini/Cactus) - Runs AI coding agents (Claude Code, Codex) in a dev container opened in VS Code, Cursor or Kiro, with short-lived AWS credentials scoped down from the user's: read-only by default, widened through just-in-time, least-privilege requests the user approves. Optional AWS deny guards, an egress allowlist, per-repository git tokens, and a host-side journal of every prompt and tool call.
+- [Emuly](https://github.com/codewarnab/emuly) - Runs Android emulators inside a dev container in your own GitHub Codespaces, so AI coding agents (Claude Code, Codex) can install, test, and record Android apps through an API and CLI while you watch in the browser. Open source (MIT).
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
