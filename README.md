@@ -98,6 +98,7 @@
 
 - [Try Out Development Containers: C++](https://github.com/microsoft/vscode-remote-try-cpp) - C++ sample project for trying out the VS Code Remote - Containers extension (maintained by Microsoft).
 - [C++ image](https://github.com/devcontainers/images/tree/main/src/cpp) - Develop C++ applications on Linux. Includes Debian C++ build tools (maintained by Microsoft).
+- [STM32 C Template](https://github.com/vim4all/STM32_C_Template) - STM32G431 firmware template in C with STM32CubeMX, CMake and OpenOCD, plus ST-Link USB access from the container on Linux and Windows hosts.
 
 ### Go
 
