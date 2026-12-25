@@ -62,6 +62,7 @@
 - [devcontainerguard](https://github.com/hamarshehmhmd/devcontainerguard) - Fast single-binary security linter for `devcontainer.json` and Dev Container Features: privileged mode, Docker socket and home mounts, unpinned images, secrets, and risks for AI coding agents running inside the container. SARIF output and a GitHub Action.
 - [Cactus](https://github.com/f-lucini/Cactus) - Runs AI coding agents (Claude Code, Codex) in a dev container opened in VS Code, Cursor or Kiro, with short-lived AWS credentials scoped down from the user's: read-only by default, widened through just-in-time, least-privilege requests the user approves. Optional AWS deny guards, an egress allowlist, per-repository git tokens, and a host-side journal of every prompt and tool call.
 - [Depot](https://depot.dev/docs/container-builds/how-to-guides/devcontainers) - Remote builders for dev container images. Run `depot configure-docker` once and the `docker buildx build` that dev container tools use goes to Depot, with a build cache shared across your team.
+- [Emuly](https://github.com/codewarnab/emuly) - Runs Android emulators inside a dev container in your own GitHub Codespaces, so AI coding agents (Claude Code, Codex) can install, test, and record Android apps through an API and CLI while you watch in the browser. Open source (MIT).
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
