@@ -60,9 +60,12 @@
 - [dc2kit](https://github.com/aashish-thapa/dc2kit) - Convert a `devcontainer.json` into a Docker Sandboxes kit, so AI coding agents (Claude Code, Codex, Gemini) run in a microVM with the same Features, lifecycle commands, and ports as your dev container.
 - [dtshim](https://github.com/korableg/dtshim) - Run host commands from inside a dev container: a symlinked client forwards args, env, and stdin to a host daemon over TCP or a Unix socket, so host-only CLIs and their credentials stay on the host, with an optional allowlist policy.
 - [devcontainerguard](https://github.com/hamarshehmhmd/devcontainerguard) - Fast single-binary security linter for `devcontainer.json` and Dev Container Features: privileged mode, Docker socket and home mounts, unpinned images, secrets, and risks for AI coding agents running inside the container. SARIF output and a GitHub Action.
+- [RepoDoctor](https://github.com/Feynman-13/repo-doctor) - Open source (MIT) CLI and GitHub Action that gives any repository a 36-check health score with HTML/Markdown/JSON/SARIF reports and configurable CI gates.
 - [Cactus](https://github.com/f-lucini/Cactus) - Runs AI coding agents (Claude Code, Codex) in a dev container opened in VS Code, Cursor or Kiro, with short-lived AWS credentials scoped down from the user's: read-only by default, widened through just-in-time, least-privilege requests the user approves. Optional AWS deny guards, an egress allowlist, per-repository git tokens, and a host-side journal of every prompt and tool call.
 - [Dev Containers CLI](https://github.com/devcontainers/cli) - Official command line tool to build, run and manage dev containers from a devcontainer.json, without an editor.
+- [MOTSELL Compose Check](https://github.com/motsell/compose-check) | [Dev Container Feature](https://github.com/motsell/compose-check/releases/tag/devcontainer-v0.2.1) - MIT-licensed offline CLI and Dev Container Feature that compares two normalized Docker Compose configurations for volume-prefix drift, network name changes, and missing explicit mounts before migration.
 - [Depot](https://depot.dev/docs/container-builds/how-to-guides/devcontainers) - Remote builders for dev container images. Run `depot configure-docker` once and the `docker buildx build` that dev container tools use goes to Depot, with a build cache shared across your team.
+- [Emuly](https://github.com/codewarnab/emuly) - Runs Android emulators inside a dev container in your own GitHub Codespaces, so AI coding agents (Claude Code, Codex) can install, test, and record Android apps through an API and CLI while you watch in the browser. Open source (MIT).
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
@@ -100,6 +103,7 @@
 
 - [Try Out Development Containers: C++](https://github.com/microsoft/vscode-remote-try-cpp) - C++ sample project for trying out the VS Code Remote - Containers extension (maintained by Microsoft).
 - [C++ image](https://github.com/devcontainers/images/tree/main/src/cpp) - Develop C++ applications on Linux. Includes Debian C++ build tools (maintained by Microsoft).
+- [STM32 C Template](https://github.com/vim4all/STM32_C_Template) - STM32G431 firmware template in C with STM32CubeMX, CMake and OpenOCD, plus ST-Link USB access from the container on Linux and Windows hosts.
 
 ### Go
 
