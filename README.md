@@ -3,13 +3,15 @@
 <div id="top"></div>
 <br />
 <div align="center">
-  <a href="https://github.com/manekinekko/awesome-devcontainers">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
+  <a href="https://awesome-devcontainers.wassim.dev/">
+    <img src="images/logo.png" alt="Awesome Dev Containers website" width="80" height="80">
   </a>
   <p align="center">
     A curated list of awesome tools and resources about <a href="https://code.visualstudio.com/docs/remote/containers">dev containers</a> for common programming languages <br /> and technology stacks to boost your developer productivity 🚀
     <br />
     <br />
+    <a href="https://awesome-devcontainers.wassim.dev/">Browse the website</a>
+    ·
     <a href="https://github.com/manekinekko/awesome-devcontainers/issues">Report an issue</a>
     ·
     <a href="https://github.com/manekinekko/awesome-devcontainers/issues">Add a resource</a>
@@ -224,14 +226,4 @@ This is the only runtime network request; it does not block the collection. If i
 fails or takes longer than five seconds, the count stays hidden and the GitHub
 link remains available.
 
-### GitHub Pages
-
-In the repository's **Settings > Pages > Build and deployment**, select
-**GitHub Actions** as the source. The workflow in
-`.github/workflows/pages.yml` builds and deploys the site when relevant changes
-reach `main`. Pull requests build and test the site without deploying it.
-You can also run the workflow manually from the Actions tab on `main`.
-
-The published URL will be `https://manekinekko.github.io/awesome-devcontainers/`.
-All local navigation is relative, so the site also supports a custom domain.
-Only `dist/` is uploaded to Pages.
+See [Deploying the website](CONTRIBUTING.md#deploying-the-website) for Cloudflare Workers and GitHub Pages instructions.
