@@ -1,0 +1,15 @@
+{
+  "name": "awesome-devcontainers",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "awesome-devcontainers.wassim.dev", "custom_domain": true }
+  ],
+  "build": {
+    "command": "npm run build",
+    "watch_dir": ["README.md", "scripts", "website"]
+  },
+  "assets": {
+    "directory": "./dist"
+  }
+}

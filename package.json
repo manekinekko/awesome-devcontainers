@@ -8,6 +8,7 @@
   },
   "scripts": {
     "build": "node scripts/build.mjs",
+    "deploy": "npx --yes wrangler@4.176.0 deploy",
     "dev": "node scripts/serve.mjs",
     "test": "node --test"
   }
