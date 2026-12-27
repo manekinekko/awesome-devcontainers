@@ -66,6 +66,7 @@
 - [MOTSELL Compose Check](https://github.com/motsell/compose-check) | [Dev Container Feature](https://github.com/motsell/compose-check/releases/tag/devcontainer-v0.2.1) - MIT-licensed offline CLI and Dev Container Feature that compares two normalized Docker Compose configurations for volume-prefix drift, network name changes, and missing explicit mounts before migration.
 - [Depot](https://depot.dev/docs/container-builds/how-to-guides/devcontainers) - Remote builders for dev container images. Run `depot configure-docker` once and the `docker buildx build` that dev container tools use goes to Depot, with a build cache shared across your team.
 - [Emuly](https://github.com/codewarnab/emuly) - Runs Android emulators inside a dev container in your own GitHub Codespaces, so AI coding agents (Claude Code, Codex) can install, test, and record Android apps through an API and CLI while you watch in the browser. Open source (MIT).
+- [Norynta free tools](https://norynta.com/try/) - Over 100 free tools that run in the browser with no account, including business paperwork, finance, crypto tax, contracts, PDFs, developer utilities, and short-video tools.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
