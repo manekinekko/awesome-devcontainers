@@ -70,6 +70,7 @@
 - [Emuly](https://github.com/codewarnab/emuly) - Runs Android emulators inside a dev container in your own GitHub Codespaces, so AI coding agents (Claude Code, Codex) can install, test, and record Android apps through an API and CLI while you watch in the browser. Open source (MIT).
 - [Norynta free tools](https://norynta.com/try/) - Over 100 free tools that run in the browser with no account, including business paperwork, finance, crypto tax, contracts, PDFs, developer utilities, and short-video tools.
 - [Carbium Dev Container Feature](https://github.com/carbium-sh/devcontainer-features) - Installs the `carbium` command line in a dev container, to call Solana RPC, DAS, WebSocket, quote and webhook services from the terminal. Runs on x64 and arm64 images based on Debian, Ubuntu or Alpine, and checks the binary against the SHA256SUMS of its release. Open source (MIT).
+- [JSON Viewer & Formatter](https://neocortexai.in/json-viewer) - Local Chrome extension for formatting, syntax-highlighting, tree-viewing, and searching JSON payloads.
 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
